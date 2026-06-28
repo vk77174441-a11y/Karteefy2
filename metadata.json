@@ -1,0 +1,6 @@
+{
+  "name": "Karteefy",
+  "description": "Karteefy is a modern, feature-rich eCommerce application inspired by Meesho with full category browsing, search, persistent wishlist and cart, integrated payments, and order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

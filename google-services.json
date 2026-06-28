@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "652799930071",
+    "project_id": "karteefy-e52c0",
+    "storage_bucket": "karteefy-e52c0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:652799930071:android:22d06d79caebd498394a92",
+        "android_client_info": {
+          "package_name": "com.karteefy.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDR9wGqbrQNR-8UJ3NwNTujmJG-QMNHHaA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,34 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- White Wallet Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,32h60c3.3,0 6,2.7 6,6v32c0,3.3 -2.7,6 -6,6H24c-3.3,0 -6,-2.7 -6,-6V38c0,-3.3 2.7,-6 6,-6Z" />
+    
+    <!-- Golden Flap Closure -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M64,46h20v16H64c-2.2,0 -4,-1.8 -4,-4v-8c0,-2.2 1.8,-4 4,-4Z" />
+    
+    <!-- White Clasp Dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,54m-2,0a2,2 0 1,1 4,0a2,2 0 1,1 -4,0" />
+
+    <!-- Deep Pink Stylized K in center of wallet -->
+    <!-- Vertical stem of K -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M36,42h4v24h-4Z" />
+    <!-- Slanted upper leg -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M40,54l10,-12h5l-11,13Z" />
+    <!-- Slanted lower leg -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M40,52l11,14h5l-12,-15Z" />
+</vector>

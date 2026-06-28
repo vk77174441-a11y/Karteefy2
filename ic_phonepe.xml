@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+    <!-- Purple Circle Background -->
+    <path
+        android:fillColor="#5F259F"
+        android:pathData="M20,20m-20,0a20,20 0 1,1 40,0a20,20 0 1,1 -40,0" />
+    <!-- White Devanagari Pe (पे) -->
+    <!-- Top Slanted Accent (Matra) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,14 L15,7.5 C14.3,7.0 13.3,7.2 12.8,7.9 C12.3,8.6 12.5,9.6 13.2,10.1 L21,15.7 Z" />
+    <!-- Main Body: Shirorekha (Horizontal Bar) and Letter Shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M11,15 h16 c0.8,0 1.5,0.7 1.5,1.5 s-0.7,1.5 -1.5,1.5 H23 v11 c0,0.8 -0.7,1.5 -1.5,1.5 s-1.5,-0.7 -1.5,-1.5 V18 H17 c-2.2,0 -4,1.8 -4,4 s1.8,4 4,4 h2 v3 c0,0.8 -0.7,1.5 -1.5,1.5 s-1.5,-0.7 -1.5,-1.5 v-2 H15 c-3.9,0 -7,-3.1 -7,-7 s3.1,-7 7,-7 Z" />
+</vector>
